@@ -1,0 +1,17 @@
+﻿{
+  "brief": {
+    "destination": "Kyoto",
+    "start_date": "2026-04-10",
+    "end_date": "2026-04-15",
+    "budget_tier": "mid-tier",
+    "group_type": "family",
+    "pace": "relaxed",
+    "raw_query": "I want a relaxed family trip to Kyoto from April 10 to April 15 2026 with a mid-tier budget."
+  },
+  "research_markdown": "- [Current events and openings in Kyoto](https://www.example.com/kyoto/events): Verified local festivals, museum hours, and temporary closures for the requested travel window.\n- [Top seasonal dining and food markets in Kyoto](https://www.example.com/kyoto/food-guide): Trending restaurants, cafes, and food markets that match the requested budget and group style.\n- [Latest travel advisory and neighborhood tips for Kyoto](https://www.example.com/kyoto/travel-advice): Current practical advice for transit, weather, and pace-based sightseeing routes.",
+  "source_urls": [
+    "https://www.example.com/kyoto/events",
+    "https://www.example.com/kyoto/food-guide",
+    "https://www.example.com/kyoto/travel-advice"
+  ]
+}
